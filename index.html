@@ -12,7 +12,7 @@
     *{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--bg);color:var(--text)}body{min-height:100dvh;background:radial-gradient(ellipse at 50% -30%,#1c2a33 0,transparent 48%),var(--bg)}button,input,select{font:inherit}button{color:inherit;cursor:pointer}button:disabled,input:disabled,select:disabled{opacity:.42;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
     .app{max-width:1500px;margin:0 auto;padding:12px 16px calc(92px + env(safe-area-inset-bottom))}.topbar{height:58px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);margin-bottom:14px}.brand{display:flex;align-items:center;gap:10px;min-width:0}.brand-mark{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(145deg,#193842,#1b6472);border:1px solid #34717c;color:#b8f6ff;font-size:17px}.brand-name{font-weight:800;letter-spacing:.13em;font-size:14px;white-space:nowrap}.brand-sub{font-size:10px;color:var(--muted);letter-spacing:.12em;margin-top:2px}.top-status{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:11px;white-space:nowrap}.status-dot{width:7px;height:7px;border-radius:50%;background:#65717c;display:inline-block}.status-dot.live{background:var(--green);box-shadow:0 0 12px #69d6a0aa}.icon-btn,.quiet-btn,.primary-btn,.danger-btn,.tab-btn,.chip,.small-btn{border:1px solid var(--line);background:var(--panel);border-radius:10px;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:38px;padding:8px 12px;font-size:12px}.icon-btn{width:40px;padding:0;font-size:17px}.quiet-btn:hover,.icon-btn:hover,.small-btn:hover,.tab-btn:hover{border-color:#4b6570;background:#1c2830}.primary-btn{background:linear-gradient(135deg,#1d8597,#146779);border-color:#2d9db0;font-weight:700;color:white}.primary-btn:hover{filter:brightness(1.12)}.danger-btn{border-color:#6a363b;background:#321e22;color:#ffc3c3}.small-btn{min-height:30px;padding:5px 9px;font-size:11px}.chip{min-height:30px;padding:5px 10px;border-radius:99px;font-size:11px;color:#c6d1da}.chip.active,.tab-btn.active{background:#143943;border-color:#347c89;color:#c7f8ff}.app-main{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:14px;align-items:start}.workspace{min-width:0}.view-header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:3px 2px 10px}.eyebrow{font-size:10px;letter-spacing:.16em;color:var(--cyan);font-weight:800}.view-title{font-size:16px;font-weight:750;margin-top:3px}.head-actions{display:flex;gap:7px;align-items:center}.stage{position:relative;background:#050709;border:1px solid #29343c;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);min-height:260px;aspect-ratio:16/9;display:grid;place-items:center}.stage canvas{display:block;width:100%;height:100%;object-fit:contain;background:#050709}.stage.empty canvas{display:none}.empty-state{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;gap:12px;background:radial-gradient(ellipse at center,#18252b 0,#080b0e 67%)}.empty-state .camera-glyph{font-size:34px;color:#7adfed}.empty-state h2{font-size:17px;margin:0}.empty-state p{max-width:390px;color:#a4b2bd;font-size:12px;line-height:1.55;margin:0}.empty-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}.hud{position:absolute;top:11px;left:12px;right:12px;display:flex;justify-content:space-between;pointer-events:none;gap:8px}.hud-group{display:flex;gap:6px;align-items:center}.hud-pill{font-size:10px;color:#e5eef3;background:#080c10b8;border:1px solid #71818a55;padding:5px 8px;border-radius:7px;backdrop-filter:blur(8px)}.rec-indicator{color:#ff8a8a}.rec-indicator:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#f66;margin-right:5px;vertical-align:1px}.grid-overlay{position:absolute;inset:0;pointer-events:none;display:none;background-image:linear-gradient(to right,transparent 33.18%,#d9f7ff70 33.33%,transparent 33.48%,transparent 66.51%,#d9f7ff70 66.66%,transparent 66.81%),linear-gradient(to bottom,transparent 33.18%,#d9f7ff70 33.33%,transparent 33.48%,transparent 66.51%,#d9f7ff70 66.66%,transparent 66.81%)}.grid-overlay.show{display:block}.center-guide{position:absolute;inset:0;pointer-events:none;display:none}.center-guide.show{display:block}.center-guide:before,.center-guide:after{content:"";position:absolute;background:#d9f7ff90}.center-guide:before{width:1px;height:20px;left:50%;top:calc(50% - 10px)}.center-guide:after{height:1px;width:20px;top:50%;left:calc(50% - 10px)}.horizon-guide{position:absolute;left:0;right:0;top:50%;border-top:1px dashed #d9f7ff90;display:none;pointer-events:none}.horizon-guide.show{display:block}.flash-layer{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}.flash-layer.fire{animation:flash .23s ease-out}@keyframes flash{0%{opacity:.85}100%{opacity:0}}.recording-bar{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);display:none;align-items:center;gap:8px;background:#080b0ddc;border:1px solid #75464b;padding:6px 10px;border-radius:99px;font-size:10px}.recording-bar.show{display:flex}.recording-dot{width:7px;height:7px;background:#f16f6f;border-radius:50%;animation:pulse 1s infinite}@keyframes pulse{50%{opacity:.25}}.camera-actions{display:flex;align-items:center;justify-content:space-between;gap:9px;padding:12px 4px 9px}.action-cluster{display:flex;align-items:center;gap:7px}.shutter{width:55px;height:55px;border-radius:50%;padding:0;background:#f1f6f8;border:5px solid #45606b;box-shadow:0 0 0 2px #d7f7ff44;color:#15232a;font-size:19px}.record-btn{width:42px;height:42px;border-radius:50%;padding:0;border:2px solid #a65b60;background:#3a1c22;color:#ffb2b2;font-size:13px}.record-btn.recording{background:#b83d49;color:#fff;box-shadow:0 0 0 5px #b83d4933}.camera-meta{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:10px;flex-wrap:wrap}.panel{background:linear-gradient(180deg,#171d23,#13181e);border:1px solid var(--line);border-radius:var(--radius);padding:13px;min-width:0}.panel+.panel{margin-top:10px}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}.panel-title{font-size:12px;font-weight:750}.panel-note{font-size:10px;color:var(--muted);line-height:1.45}.side-column{display:flex;flex-direction:column;gap:10px}.look-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.look-card{position:relative;text-align:left;background:#10151a;border:1px solid #2a343d;border-radius:11px;padding:9px;min-width:0;min-height:70px}.look-card.active{border-color:#4bb9ca;background:#12313a;box-shadow:inset 0 0 0 1px #4bb9ca22}.look-swatch{height:22px;border-radius:6px;margin-bottom:7px;background:linear-gradient(110deg,#83b9ce,#d6c091 48%,#446d55)}.look-name{font-size:10px;font-weight:700;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.look-meta{display:block;color:var(--muted);font-size:9px;margin-top:2px}.control{margin:10px 0}.control-head{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:6px}.control label,.field-label{font-size:11px;color:#cbd6de}.value{font-size:10px;color:var(--cyan);font-variant-numeric:tabular-nums}.range{width:100%;accent-color:var(--cyan);height:19px;margin:0}.field{width:100%;min-height:36px;background:#0e1318;border:1px solid #2b3740;color:var(--text);border-radius:9px;padding:7px 9px;font-size:11px}.field-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}.field-wrap{min-width:0}.field-wrap .field-label{display:block;margin:0 0 5px}.check-row{display:flex;align-items:center;gap:8px;font-size:11px;color:#cbd6de;margin:8px 0}.check-row input{accent-color:var(--cyan)}.segmented{display:flex;flex-wrap:wrap;gap:5px}.segmented button{flex:1;min-width:55px;border:1px solid var(--line);background:#10161b;color:#aab8c2;border-radius:8px;padding:7px 6px;font-size:10px}.segmented button.active{background:#143943;border-color:#357f8c;color:#d7fbff}.section-divider{border:0;border-top:1px solid var(--line);margin:12px 0}.tabbar{position:fixed;z-index:30;bottom:0;left:0;right:0;display:flex;justify-content:center;gap:8px;padding:9px 12px calc(9px + env(safe-area-inset-bottom));background:#0d1217eF;border-top:1px solid #28323a;backdrop-filter:blur(16px)}.tab-btn{min-width:110px;background:transparent;border-color:transparent;color:#8e9ca8}.tab-btn.active{color:#d8fbff}.tab-icon{font-size:15px}.workspace-page{display:none}.workspace-page.active{display:block}.page-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.page-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px;min-width:0}.page-card h3{font-size:13px;margin:0 0 5px}.page-card p{font-size:11px;color:var(--muted);line-height:1.5;margin:0 0 12px}.gallery-toolbar{display:flex;flex-wrap:wrap;gap:7px;align-items:center;justify-content:space-between;margin:10px 0}.gallery-filters{display:flex;gap:6px}.gallery-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.gallery-item{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;min-width:0}.gallery-thumb{width:100%;aspect-ratio:4/3;display:block;object-fit:cover;background:#070a0d}.gallery-item-body{padding:8px}.gallery-name{font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.gallery-info{font-size:9px;color:var(--muted);margin:4px 0 7px}.gallery-actions{display:flex;gap:5px;flex-wrap:wrap}.empty-gallery{padding:48px 15px;text-align:center;color:var(--muted);border:1px dashed #35414a;border-radius:14px;font-size:12px;grid-column:1/-1}.modal-backdrop{position:fixed;inset:0;z-index:60;background:#000b;display:none;align-items:center;justify-content:center;padding:16px}.modal-backdrop.show{display:flex}.modal{width:min(680px,100%);max-height:90dvh;overflow:auto;background:#141a20;border:1px solid #39454e;border-radius:17px;padding:16px;box-shadow:var(--shadow)}.modal-head{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:12px}.modal-head h2{font-size:15px;margin:0}.modal-media{width:100%;max-height:65dvh;object-fit:contain;background:#06080a;border-radius:10px}.modal-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.toast{position:fixed;z-index:100;left:50%;bottom:calc(82px + env(safe-area-inset-bottom));transform:translate(-50%,15px);opacity:0;pointer-events:none;background:#202a32;border:1px solid #465761;border-radius:10px;padding:10px 14px;font-size:11px;max-width:min(90vw,540px);box-shadow:var(--shadow);transition:.2s}.toast.show{opacity:1;transform:translate(-50%,0)}.warn{color:var(--amber)}.good{color:var(--green)}.bad{color:var(--red)}.histogram{width:100%;height:85px;background:#0b1014;border:1px solid var(--line);border-radius:8px}.diagnostic-list{display:grid;grid-template-columns:1fr auto;gap:8px;font-size:10px}.diagnostic-list span:nth-child(odd){color:var(--muted)}.diagnostic-list span:nth-child(even){text-align:right;font-variant-numeric:tabular-nums}.hidden-input{display:none}.advanced{display:none}.advanced.show{display:block}.notice{background:#11252b;border:1px solid #28515b;color:#c9edf2;padding:9px 10px;border-radius:9px;font-size:10px;line-height:1.5}.notice.amber{background:#2a2114;border-color:#66502d;color:#f7dba9}.footer-note{text-align:center;color:#73808a;font-size:9px;margin:18px 0}.capture-preview{display:none}
     .preview-stack{display:grid;gap:10px}.feed-card{overflow:hidden;border:1px solid #2b3944;border-radius:16px;background:linear-gradient(180deg,#121b24,#080d13);box-shadow:var(--shadow)}.feed-topline{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 12px;background:#121a22;border-bottom:1px solid #2a3540;color:#e4edf2;font-weight:800;font-size:10px;letter-spacing:.055em}.feed-status{font-size:9px;font-weight:650;letter-spacing:.035em;color:#a7b4bf;background:#29333c;border:1px solid #43515e;border-radius:6px;padding:4px 7px}.feed-status.live-engine{color:#a7f4cf;background:#15332b;border-color:#286248}.source-feed-window{position:relative;aspect-ratio:4/3;min-height:205px;max-height:52vh;display:grid;place-items:center;background:#03070a;overflow:hidden}.source-feed-media{width:100%;height:100%;display:block;object-fit:contain;background:#03070a}.source-feed-media[hidden]{display:none}.source-feed-media.selfie{transform:scaleX(-1)}.source-feed-empty{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#8595a2;background:radial-gradient(ellipse at center,#19242e,#05090d 72%);font-size:11px}.source-feed-empty strong{color:#d9e5ec;font-size:13px}.feed-camera-icon{font-size:27px;color:#77d9e8}.anime-feed-card .feed-topline{background:linear-gradient(90deg,#171e2a,#15212a)}.anime-feed-card .stage{border:0;border-radius:0;box-shadow:none;min-height:205px;aspect-ratio:4/3}.anime-feed-card .stage canvas{width:100%;height:100%;object-fit:contain}.engine-state-row{display:flex;align-items:center;gap:7px;margin:2px 0 9px;font-size:10px;color:#dbe7ed}.engine-state-dot{width:7px;height:7px;border-radius:50%;background:#64717b;box-shadow:0 0 0 3px #64717b22}.engine-state-dot.active{background:#69d6a0;box-shadow:0 0 0 3px #69d6a022}.engine-state-mode{margin-left:auto;color:#8ee7f1;border:1px solid #2b6671;background:#12313a;border-radius:6px;padding:3px 6px;font-size:8px;letter-spacing:.08em}.scene-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:0 0 9px}.scene-metrics span{background:#0e151b;border:1px solid #26343d;border-radius:7px;padding:6px 5px;text-align:center;color:#81919d;font-size:9px}.scene-metrics b{display:block;color:#dce8ee;font-size:11px;margin-top:2px;font-variant-numeric:tabular-nums}
-    @media(max-width:1050px){.app-main{grid-template-columns:minmax(0,1fr) 285px}.gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    @media(max-width:1050px){.app-main{display:block}.side-column{margin-top:10px}.gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
     @media(max-width:760px){.app{padding:8px 9px calc(84px + env(safe-area-inset-bottom))}.topbar{height:50px;margin-bottom:10px}.brand-name{font-size:12px}.brand-sub{font-size:9px}.top-status .status-text{display:none}.app-main{display:block}.side-column{margin-top:10px}.stage{aspect-ratio:4/3;min-height:240px;border-radius:14px}.camera-actions{padding:9px 2px}.action-cluster .wide-label{display:none}.look-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.panel{padding:11px}.page-grid{grid-template-columns:1fr}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tab-btn{min-width:0;flex:1;max-width:150px;padding:7px 8px}.tab-btn .tab-text{font-size:10px}.head-actions .quiet-btn{min-height:34px;padding:6px 8px}.camera-meta{font-size:9px}}
     @media(max-width:390px){.look-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stage{min-height:220px}.gallery-grid{gap:7px}.top-status{gap:5px}.brand-mark{width:30px;height:30px}}
   </style>
@@ -67,7 +67,7 @@
             <div class="panel-head"><div class="panel-title">Quick adjustments</div><button class="small-btn" id="resetQuick">Reset</button></div>
             <div class="control"><div class="control-head"><label for="intensity">Anime intensity</label><span class="value" id="intensityVal">80%</span></div><input class="range" id="intensity" data-uniform="intensity" type="range" min="0" max="100" value="80"></div>
             <div class="control"><div class="control-head"><label for="outline">Outline strength</label><span class="value" id="outlineVal">55%</span></div><input class="range" id="outline" data-uniform="outline" type="range" min="0" max="100" value="55"></div>
-            <div class="control"><div class="control-head"><label for="shading">Shading levels</label><span class="value" id="shadingVal">4 bands</span></div><input class="range" id="shading" data-uniform="bands" type="range" min="2" max="5" step="1" value="4"></div>
+            <div class="control"><div class="control-head"><label for="shading">Shading levels</label><span class="value" id="shadingVal">6 bands</span></div><input class="range" id="shading" data-uniform="bands" type="range" min="3" max="8" step="1" value="6"></div>
             <div class="control"><div class="control-head"><label for="vibrance">Colour vibrance</label><span class="value" id="vibranceVal">56%</span></div><input class="range" id="vibrance" data-uniform="vibrance" type="range" min="0" max="100" value="56"></div>
           </section>
           <section class="panel">
@@ -95,7 +95,7 @@
         <div class="page-card"><h3>Look designer</h3><p>These controls change the live GPU rendering pipeline. A reset restores the selected preset.</p>
           <div class="control"><div class="control-head"><label for="lookIntensity">Anime intensity</label><span class="value" id="lookIntensityVal">80%</span></div><input class="range" id="lookIntensity" data-uniform="intensity" type="range" min="0" max="100" value="80"></div>
           <div class="control"><div class="control-head"><label for="lookOutline">Outline strength</label><span class="value" id="lookOutlineVal">55%</span></div><input class="range" id="lookOutline" data-uniform="outline" type="range" min="0" max="100" value="55"></div>
-          <div class="control"><div class="control-head"><label for="lookBands">Tonal bands</label><span class="value" id="lookBandsVal">4 bands</span></div><input class="range" id="lookBands" data-uniform="bands" type="range" min="2" max="5" step="1" value="4"></div>
+          <div class="control"><div class="control-head"><label for="lookBands">Tonal bands</label><span class="value" id="lookBandsVal">6 bands</span></div><input class="range" id="lookBands" data-uniform="bands" type="range" min="3" max="8" step="1" value="6"></div>
           <div class="control"><div class="control-head"><label for="lookVibrance">Vibrance</label><span class="value" id="lookVibranceVal">56%</span></div><input class="range" id="lookVibrance" data-uniform="vibrance" type="range" min="0" max="100" value="56"></div>
           <div class="control"><div class="control-head"><label for="lookBrightness">Brightness</label><span class="value" id="lookBrightnessVal">0</span></div><input class="range" id="lookBrightness" data-uniform="brightness" type="range" min="-30" max="30" value="0"></div>
           <div class="control"><div class="control-head"><label for="lookContrast">Contrast</label><span class="value" id="lookContrastVal">100%</span></div><input class="range" id="lookContrast" data-uniform="contrast" type="range" min="50" max="160" value="100"></div>
@@ -191,20 +191,20 @@
     toast:$('toast'), gallery:$('galleryGrid'), modal:$('modalBackdrop'), modalTitle:$('modalTitle'), modalContent:$('modalContent')
   };
   const LOOKS = [
-    {id:'clean',name:'Clean Cel Anime',desc:'Balanced colour · ink contours · cel shadows',swatch:'linear-gradient(110deg,#83b9ce,#d6c091 48%,#446d55)',v:{intensity:92,outline:68,bands:4,vibrance:64,brightness:0,contrast:114,saturation:111,warmth:0,edgeThreshold:30,shadowTone:'cool',outlineColor:'dark'}},
-    {id:'daylight',name:'Anime Daylight',desc:'Clear sky and foliage',swatch:'linear-gradient(110deg,#78c7ec,#9cce83 55%,#ead9a2)',v:{intensity:84,outline:48,bands:4,vibrance:68,brightness:4,contrast:108,saturation:112,warmth:2,edgeThreshold:32,shadowTone:'cool',outlineColor:'navy'}},
-    {id:'nature',name:'Nature Anime',desc:'Natural greens and earth',swatch:'linear-gradient(110deg,#a9d3a2,#447b55 55%,#c6b57a)',v:{intensity:86,outline:53,bands:4,vibrance:73,brightness:1,contrast:110,saturation:115,warmth:1,edgeThreshold:32,shadowTone:'warm',outlineColor:'dark'}},
-    {id:'cinematic',name:'Cinematic Anime',desc:'Dramatic tonal separation',swatch:'linear-gradient(110deg,#345b76,#a36f62 55%,#e3bd76)',v:{intensity:88,outline:59,bands:4,vibrance:52,brightness:-2,contrast:127,saturation:106,warmth:4,edgeThreshold:38,shadowTone:'cool',outlineColor:'navy'}},
-    {id:'golden',name:'Golden Hour Anime',desc:'Warm sunlight and shadows',swatch:'linear-gradient(110deg,#f0bd70,#d77e55 55%,#59675b)',v:{intensity:86,outline:48,bands:3,vibrance:65,brightness:3,contrast:112,saturation:112,warmth:18,edgeThreshold:33,shadowTone:'warm',outlineColor:'brown'}},
-    {id:'night',name:'Night Anime',desc:'Defined dark scenes',swatch:'linear-gradient(110deg,#101a37,#425d91 55%,#bc78ba)',v:{intensity:90,outline:60,bands:4,vibrance:62,brightness:5,contrast:124,saturation:118,warmth:-9,edgeThreshold:34,shadowTone:'purple',outlineColor:'navy'}},
-    {id:'soft',name:'Soft Anime',desc:'Gentle pastel treatment',swatch:'linear-gradient(110deg,#f3c8d5,#b6d9d3 55%,#d8c9ee)',v:{intensity:66,outline:23,bands:5,vibrance:43,brightness:7,contrast:91,saturation:90,warmth:4,edgeThreshold:48,shadowTone:'warm',outlineColor:'brown'}},
-    {id:'action',name:'Bold Action Anime',desc:'Strong graphic contours',swatch:'linear-gradient(110deg,#e74d54,#f1bc56 55%,#263a58)',v:{intensity:100,outline:88,bands:3,vibrance:78,brightness:0,contrast:140,saturation:125,warmth:0,edgeThreshold:22,shadowTone:'cool',outlineColor:'dark'}},
-    {id:'retro',name:'Retro Anime',desc:'Muted vintage palette',swatch:'linear-gradient(110deg,#d5b98a,#8e9d83 55%,#9d6e65)',v:{intensity:76,outline:51,bands:3,vibrance:39,brightness:2,contrast:107,saturation:83,warmth:8,edgeThreshold:40,shadowTone:'warm',outlineColor:'brown'}},
-    {id:'pastel',name:'Pastel Anime',desc:'Light and airy palette',swatch:'linear-gradient(110deg,#a9d7ee,#f0b9d3 55%,#c9e1be)',v:{intensity:74,outline:30,bands:4,vibrance:48,brightness:10,contrast:89,saturation:94,warmth:4,edgeThreshold:50,shadowTone:'purple',outlineColor:'none'}},
-    {id:'urban',name:'Urban Anime',desc:'Architectural edge clarity',swatch:'linear-gradient(110deg,#aab7c0,#637b8c 55%,#bf966f)',v:{intensity:82,outline:63,bands:4,vibrance:46,brightness:1,contrast:118,saturation:93,warmth:-1,edgeThreshold:28,shadowTone:'cool',outlineColor:'navy'}},
-    {id:'contrast',name:'High Contrast Anime',desc:'Strong light and dark regions',swatch:'linear-gradient(110deg,#f1e3be,#d66f5c 55%,#273047)',v:{intensity:95,outline:76,bands:3,vibrance:72,brightness:-1,contrast:145,saturation:120,warmth:0,edgeThreshold:25,shadowTone:'cool',outlineColor:'dark'}}
+    {id:'clean',name:'Clean Cel Anime',desc:'Neutral colour · smooth cel regions · clean contours',swatch:'linear-gradient(110deg,#83b9ce,#d6c091 48%,#446d55)',v:{intensity:72,outline:52,bands:7,vibrance:52,brightness:0,contrast:100,saturation:100,warmth:0,edgeThreshold:40,shadowTone:'neutral',outlineColor:'dark',shadows:10,highlights:24,sharpness:26,denoise:58}},
+    {id:'daylight',name:'Anime Daylight',desc:'Clear daylight with protected highlights',swatch:'linear-gradient(110deg,#78c7ec,#9cce83 55%,#ead9a2)',v:{intensity:44,outline:23,bands:7,vibrance:52,brightness:1,contrast:102,saturation:104,warmth:1,edgeThreshold:57,shadowTone:'neutral',outlineColor:'navy',shadows:10,highlights:24,sharpness:23,denoise:44}},
+    {id:'nature',name:'Nature Anime',desc:'Subtle foliage separation and natural greens',swatch:'linear-gradient(110deg,#a9d3a2,#447b55 55%,#c6b57a)',v:{intensity:48,outline:28,bands:6,vibrance:54,brightness:0,contrast:104,saturation:106,warmth:1,edgeThreshold:54,shadowTone:'neutral',outlineColor:'dark',shadows:10,highlights:18,sharpness:25,denoise:50}},
+    {id:'cinematic',name:'Cinematic Anime',desc:'Controlled contrast with gentle cool shadows',swatch:'linear-gradient(110deg,#345b76,#a36f62 55%,#e3bd76)',v:{intensity:53,outline:34,bands:6,vibrance:46,brightness:-1,contrast:108,saturation:101,warmth:1,edgeThreshold:52,shadowTone:'cool',outlineColor:'navy',shadows:8,highlights:24,sharpness:24,denoise:50}},
+    {id:'golden',name:'Golden Hour Anime',desc:'Warm highlights without orange colour clipping',swatch:'linear-gradient(110deg,#f0bd70,#d77e55 55%,#59675b)',v:{intensity:48,outline:24,bands:6,vibrance:51,brightness:1,contrast:103,saturation:104,warmth:5,edgeThreshold:56,shadowTone:'warm',outlineColor:'brown',shadows:9,highlights:26,sharpness:22,denoise:48}},
+    {id:'night',name:'Night Anime',desc:'Visible dark detail and restrained night colour',swatch:'linear-gradient(110deg,#101a37,#425d91 55%,#bc78ba)',v:{intensity:46,outline:30,bands:7,vibrance:49,brightness:2,contrast:105,saturation:104,warmth:-3,edgeThreshold:54,shadowTone:'purple',outlineColor:'navy',shadows:22,highlights:24,sharpness:23,denoise:55}},
+    {id:'soft',name:'Soft Anime',desc:'Smooth transitions and delicate outlines',swatch:'linear-gradient(110deg,#f3c8d5,#b6d9d3 55%,#d8c9ee)',v:{intensity:34,outline:14,bands:8,vibrance:43,brightness:2,contrast:97,saturation:97,warmth:1,edgeThreshold:63,shadowTone:'neutral',outlineColor:'brown',shadows:12,highlights:20,sharpness:20,denoise:54}},
+    {id:'action',name:'Bold Action Anime',desc:'Stronger graphic lines while preserving detail',swatch:'linear-gradient(110deg,#e74d54,#f1bc56 55%,#263a58)',v:{intensity:64,outline:52,bands:6,vibrance:56,brightness:0,contrast:108,saturation:105,warmth:0,edgeThreshold:46,shadowTone:'neutral',outlineColor:'dark',shadows:8,highlights:18,sharpness:25,denoise:48}},
+    {id:'retro',name:'Retro Anime',desc:'Muted vintage colour and gentle contours',swatch:'linear-gradient(110deg,#d5b98a,#8e9d83 55%,#9d6e65)',v:{intensity:40,outline:24,bands:6,vibrance:39,brightness:1,contrast:101,saturation:94,warmth:3,edgeThreshold:59,shadowTone:'warm',outlineColor:'brown',shadows:10,highlights:20,sharpness:22,denoise:50}},
+    {id:'pastel',name:'Pastel Anime',desc:'Light palette with protected white surfaces',swatch:'linear-gradient(110deg,#a9d7ee,#f0b9d3 55%,#c9e1be)',v:{intensity:35,outline:14,bands:8,vibrance:44,brightness:3,contrast:96,saturation:98,warmth:1,edgeThreshold:63,shadowTone:'neutral',outlineColor:'none',shadows:12,highlights:25,sharpness:20,denoise:54}},
+    {id:'urban',name:'Urban Anime',desc:'Architectural edges with neutral material colours',swatch:'linear-gradient(110deg,#aab7c0,#637b8c 55%,#bf966f)',v:{intensity:45,outline:34,bands:6,vibrance:43,brightness:0,contrast:106,saturation:97,warmth:0,edgeThreshold:53,shadowTone:'neutral',outlineColor:'navy',shadows:8,highlights:20,sharpness:25,denoise:48}},
+    {id:'contrast',name:'High Contrast Anime',desc:'Clear tonal separation without crushed shadows',swatch:'linear-gradient(110deg,#f1e3be,#d66f5c 55%,#273047)',v:{intensity:60,outline:44,bands:6,vibrance:53,brightness:0,contrast:108,saturation:104,warmth:0,edgeThreshold:47,shadowTone:'neutral',outlineColor:'dark',shadows:14,highlights:26,sharpness:25,denoise:48}}
   ];
-  const DEFAULTS = {...LOOKS[0].v, tint:0, shadows:0, highlights:0, sharpness:35, denoise:28};
+  const DEFAULTS = {...LOOKS[0].v, tint:0};
   let state = {
     stream:null,track:null,cameraStarting:false,cameraStartToken:0,renderer:null,gl:null,program:null,texture:null,textureWidth:0,textureHeight:0,raf:0,videoFrameCallback:0,activeLook:'clean',params:{...DEFAULTS},
     compare:false,holdOriginal:false,skipCompareClick:false,recordOverlaySnapshot:null,captureStill:null,captureStillUrl:null,sourceMode:'none',image:null,imageUrl:null, cameraFacing:'environment',deviceId:'',cameraCaps:null,cameraSettings:null,autoGain:[1,1,1],autoBalance:true,edgePreview:false,colorClipWarning:false,
@@ -213,7 +213,7 @@
     db:null,galleryItems:[],galleryFilter:'all',modalItem:null,objectUrls:new Map(),customLooks:[],profiles:[],
     aspect:'source',mirror:true,quality:'balanced',warningHighlights:false,warningShadows:false,focusPeaking:false,
     hardware:{zoom:false,torch:false,focusModes:[],focusDistance:false,pan:false,tilt:false,exposure:false,exposureTime:false,iso:false,exposureModes:[],whiteBalanceModes:[],colorTemperature:false},
-    sourceWidth:0,sourceHeight:0,outputWidth:0,outputHeight:0,outputMode:'preview',renderError:'',recordBytes:0,adaptiveScale:1,lowFpsCount:0,highFpsCount:0,performanceNote:'Balanced rendering', sceneExposure:1,sceneStats:[0,0,0,0.45],sceneAnalysis:{skin:0,foliage:0,sky:0,light:0.45,contrast:0,neutralCount:0,classification:'Waiting for a live scene'},sceneAware:true,temporalLock:true,skinProtect:true,structureRecover:true,lastSceneAnalysis:0,analysisCanvas:null,analysisContext:null,analysisData:null,analysisBins:null,
+    sourceWidth:0,sourceHeight:0,outputWidth:0,outputHeight:0,outputMode:'preview',renderError:'',recordBytes:0,adaptiveScale:1,lowFpsCount:0,highFpsCount:0,performanceNote:'Balanced rendering', sceneExposure:1,sceneStats:[0,0,0,0.45],sceneAnalysis:{skin:0,foliage:0,sky:0,light:0.45,contrast:0,adaptiveContrast:1,brightRatio:0,darkRatio:0,neutralCount:0,classification:'Waiting for a live scene'},sceneAware:true,temporalLock:true,skinProtect:true,structureRecover:true,lastSceneAnalysis:0,analysisCanvas:null,analysisContext:null,analysisData:null,analysisBins:null,
     renderOptions:{timer:0,burst:1},
   };
 
@@ -232,36 +232,109 @@
   uniform float u_outlineNone,u_compare,u_highlightWarn,u_shadowWarn,u_focusPeaking,u_edgePreview,u_colorClipWarn,u_original;
   uniform float u_sceneExposure,u_regionStrength,u_sceneAware,u_skinProtect,u_structureRecover;
   uniform vec4 u_sceneStats;
+  uniform vec4 u_sceneQuality;
 
-  vec3 sampleAt(vec2 p){ return texture(u_image,clamp(p,vec2(0.001),vec2(0.999))).rgb; }
-  float lum(vec3 c){return dot(c,vec3(0.2126,0.7152,0.0722));}
-  float satRange(vec3 c){return max(c.r,max(c.g,c.b))-min(c.r,min(c.g,c.b));}
-  float edgeWeight(vec3 sampleColor,vec3 center,float spatial){float dL=lum(sampleColor)-lum(center);vec3 dc=sampleColor-center;return spatial/(1.0+22.0*dL*dL+4.5*dot(dc,dc));}
+  vec3 srgbToLinear(vec3 c){
+    vec3 lo=c/12.92;
+    vec3 hi=pow((c+vec3(0.055))/1.055,vec3(2.4));
+    return mix(hi,lo,lessThanEqual(c,vec3(0.04045)));
+  }
+  vec3 linearToSrgb(vec3 c){
+    c=max(c,vec3(0.0));
+    vec3 lo=12.92*c;
+    vec3 hi=1.055*pow(c,vec3(1.0/2.4))-vec3(0.055);
+    return mix(hi,lo,lessThanEqual(c,vec3(0.0031308)));
+  }
+  vec3 linearToOklab(vec3 c){
+    float l=0.4122214708*c.r+0.5363325363*c.g+0.0514459929*c.b;
+    float m=0.2119034982*c.r+0.6806995451*c.g+0.1073969566*c.b;
+    float s=0.0883024619*c.r+0.2817188376*c.g+0.6299787005*c.b;
+    vec3 lms=pow(max(vec3(l,m,s),vec3(0.0)),vec3(1.0/3.0));
+    return vec3(
+      0.2104542553*lms.x+0.7936177850*lms.y-0.0040720468*lms.z,
+      1.9779984951*lms.x-2.4285922050*lms.y+0.4505937099*lms.z,
+      0.0259040371*lms.x+0.7827717662*lms.y-0.8086757660*lms.z
+    );
+  }
+  vec3 oklabToLinear(vec3 c){
+    float l_=c.x+0.3963377774*c.y+0.2158037573*c.z;
+    float m_=c.x-0.1055613458*c.y-0.0638541728*c.z;
+    float s_=c.x-0.0894841775*c.y-1.2914855480*c.z;
+    float l=l_*l_*l_,m=m_*m_*m_,s=s_*s_*s_;
+    return vec3(
+      4.0767416621*l-3.3077115913*m+0.2309699292*s,
+      -1.2684380046*l+2.6097574011*m-0.3413193965*s,
+      -0.0041960863*l-0.7034186147*m+1.7076147010*s
+    );
+  }
+  vec3 sampleSrgbAt(vec2 p){return texture(u_image,clamp(p,vec2(0.001),vec2(0.999))).rgb;}
+  vec3 sampleAt(vec2 p){
+    vec3 linear=srgbToLinear(sampleSrgbAt(p))*u_autoGain*clamp(u_sceneExposure,0.94,1.06);
+    return linearToOklab(max(linear,vec3(0.0)));
+  }
+  float lum(vec3 c){return c.x;}
+  float satRange(vec3 c){return length(c.yz);}
+  float edgeWeight(vec3 sampleColor,vec3 center,float spatial){
+    vec3 d=sampleColor-center;
+    return spatial/(1.0+22.0*d.x*d.x+7.0*dot(d.yz,d.yz));
+  }
+  float softBands(float value,float levels){
+    float scaled=clamp(value,0.0,1.0)*(levels-1.0);
+    float band=floor(scaled);
+    float part=fract(scaled);
+    float eased=smoothstep(0.25,0.75,part);
+    return (band+eased)/(levels-1.0);
+  }
   void main(){
     vec2 uv=(v_uv-0.5)*u_uvScale+0.5;
-    if(u_mirror>0.5) uv.x=1.0-uv.x;
-    vec3 c00=sampleAt(uv+u_texel*vec2(-1.0,-1.0));
-    vec3 c10=sampleAt(uv+u_texel*vec2( 0.0,-1.0));
-    vec3 c20=sampleAt(uv+u_texel*vec2( 1.0,-1.0));
-    vec3 c01=sampleAt(uv+u_texel*vec2(-1.0, 0.0));
+    if(u_mirror>0.5)uv.x=1.0-uv.x;
+    vec3 centerSrgb=sampleSrgbAt(uv);
+    const float filterRadius=1.8;
+    vec3 c00=sampleAt(uv+u_texel*vec2(-filterRadius,-filterRadius));
+    vec3 c10=sampleAt(uv+u_texel*vec2( 0.0,-filterRadius));
+    vec3 c20=sampleAt(uv+u_texel*vec2( filterRadius,-filterRadius));
+    vec3 c01=sampleAt(uv+u_texel*vec2(-filterRadius, 0.0));
     vec3 c11=sampleAt(uv);
-    vec3 c21=sampleAt(uv+u_texel*vec2( 1.0, 0.0));
-    vec3 c02=sampleAt(uv+u_texel*vec2(-1.0, 1.0));
-    vec3 c12=sampleAt(uv+u_texel*vec2( 0.0, 1.0));
-    vec3 c22=sampleAt(uv+u_texel*vec2( 1.0, 1.0));
+    vec3 c21=sampleAt(uv+u_texel*vec2( filterRadius, 0.0));
+    vec3 c02=sampleAt(uv+u_texel*vec2(-filterRadius, filterRadius));
+    vec3 c12=sampleAt(uv+u_texel*vec2( 0.0, filterRadius));
+    vec3 c22=sampleAt(uv+u_texel*vec2( filterRadius, filterRadius));
 
-    // Edge-aware smoothing uses a low-cost rational range weight to keep the mobile GPU path light.
-    float rangeMix=clamp(u_denoise/100.0,0.0,0.75);
-    float w00=edgeWeight(c00,c11,0.52),w10=edgeWeight(c10,c11,0.72),w20=edgeWeight(c20,c11,0.52);
-    float w01=edgeWeight(c01,c11,0.72),w21=edgeWeight(c21,c11,0.72),w02=edgeWeight(c02,c11,0.52);
-    float w12=edgeWeight(c12,c11,0.72),w22=edgeWeight(c22,c11,0.52);
+    // Estimate the local structure direction from the same 3x3 sample set.
+    // Smoothing is favoured along the contour tangent and reduced across it.
+    float l00=lum(c00),l10=lum(c10),l20=lum(c20),l01=lum(c01),l21=lum(c21),l02=lum(c02),l12=lum(c12),l22=lum(c22);
+    float gx=(-l00-2.0*l01-l02)+(l20+2.0*l21+l22);
+    float gy=(-l00-2.0*l10-l20)+(l02+2.0*l12+l22);
+    float gradientLength=length(vec2(gx,gy));
+    vec2 edgeTangent=normalize(vec2(-gy,gx)+vec2(0.00001,0.0));
+    float directionalConfidence=smoothstep(0.018,0.095,gradientLength)*0.82;
+    float d00=mix(1.0,0.72+0.76*abs(dot(vec2(-0.7071,-0.7071),edgeTangent)),directionalConfidence);
+    float d10=mix(1.0,0.72+0.76*abs(dot(vec2( 0.0,-1.0),edgeTangent)),directionalConfidence);
+    float d20=mix(1.0,0.72+0.76*abs(dot(vec2( 0.7071,-0.7071),edgeTangent)),directionalConfidence);
+    float d01=mix(1.0,0.72+0.76*abs(dot(vec2(-1.0, 0.0),edgeTangent)),directionalConfidence);
+    float d21=mix(1.0,0.72+0.76*abs(dot(vec2( 1.0, 0.0),edgeTangent)),directionalConfidence);
+    float d02=mix(1.0,0.72+0.76*abs(dot(vec2(-0.7071, 0.7071),edgeTangent)),directionalConfidence);
+    float d12=mix(1.0,0.72+0.76*abs(dot(vec2( 0.0, 1.0),edgeTangent)),directionalConfidence);
+    float d22=mix(1.0,0.72+0.76*abs(dot(vec2( 0.7071, 0.7071),edgeTangent)),directionalConfidence);
+
+    // Edge-aware smoothing in perceptual colour space: suppress texture noise without smearing contours.
+    float rangeMix=clamp(u_denoise/100.0,0.0,0.62);
+    float w00=edgeWeight(c00,c11,0.52*d00),w10=edgeWeight(c10,c11,0.72*d10),w20=edgeWeight(c20,c11,0.52*d20);
+    float w01=edgeWeight(c01,c11,0.72*d01),w21=edgeWeight(c21,c11,0.72*d21),w02=edgeWeight(c02,c11,0.52*d02);
+    float w12=edgeWeight(c12,c11,0.72*d12),w22=edgeWeight(c22,c11,0.52*d22);
     vec3 sum=c11+c00*w00+c10*w10+c20*w20+c01*w01+c21*w21+c02*w02+c12*w12+c22*w22;
     float weightSum=1.0+w00+w10+w20+w01+w21+w02+w12+w22;
     vec3 smoothColor=sum/max(weightSum,0.0001);
-    vec3 base=mix(c11,smoothColor,rangeMix*0.62);
+    vec3 base=mix(c11,smoothColor,rangeMix*1.12);
+    float srcMax=max(centerSrgb.r,max(centerSrgb.g,centerSrgb.b));
+    float srcMin=min(centerSrgb.r,min(centerSrgb.g,centerSrgb.b));
+    float srcChroma=srcMax-srcMin;
+    float skinSurface=smoothstep(0.008,0.105,centerSrgb.r-centerSrgb.g)*smoothstep(0.006,0.085,centerSrgb.g-centerSrgb.b)*smoothstep(0.07,0.18,c11.x)*(1.0-smoothstep(0.55,0.80,srcChroma));
+    float neutralFabric=(1.0-smoothstep(0.035,0.13,srcChroma))*smoothstep(0.42,0.72,c11.x)*(1.0-smoothstep(0.985,1.0,c11.x));
+    float materialSmooth=clamp(skinSurface*0.38+neutralFabric*0.18,0.0,0.34);
+    base=mix(base,smoothColor,materialSmooth);
 
-    // Four-sector Kuwahara-inspired abstraction reuses the existing 3×3 samples.
-    // This avoids extra texture reads while flattening texture inside coherent regions.
+    // Local low-variance sectors flatten fine texture while keeping the larger object edge.
     vec3 k0=(c00+c10+c01+c11)*0.25;
     vec3 k1=(c10+c20+c11+c21)*0.25;
     vec3 k2=(c01+c11+c02+c12)*0.25;
@@ -272,90 +345,93 @@
     float v2=((lum(c01)-m2)*(lum(c01)-m2)+(lum(c11)-m2)*(lum(c11)-m2)+(lum(c02)-m2)*(lum(c02)-m2)+(lum(c12)-m2)*(lum(c12)-m2))*0.25;
     float v3=((lum(c11)-m3)*(lum(c11)-m3)+(lum(c21)-m3)*(lum(c21)-m3)+(lum(c12)-m3)*(lum(c12)-m3)+(lum(c22)-m3)*(lum(c22)-m3))*0.25;
     vec3 regionChoice=v0<=v1&&v0<=v2&&v0<=v3?k0:(v1<=v2&&v1<=v3?k1:(v2<=v3?k2:k3));
-    float paintMix=clamp(u_intensity*0.28+u_denoise*0.0012,0.0,0.34);
+    float paintMix=clamp(u_intensity*0.38+u_denoise*0.00060,0.0,0.36);
     base=mix(base,regionChoice,paintMix);
 
-    // Sobel luminance and chroma contours, preserving long object boundaries.
-    float l00=lum(c00),l10=lum(c10),l20=lum(c20),l01=lum(c01),l21=lum(c21),l02=lum(c02),l12=lum(c12),l22=lum(c22);
-    float gx=(-l00-2.0*l01-l02)+(l20+2.0*l21+l22);
-    float gy=(-l00-2.0*l10-l20)+(l02+2.0*l12+l22);
-    float lumEdge=length(vec2(gx,gy))*0.25;
+    // Perceptual Sobel contours use lightness and chroma boundaries.
+    float lumEdge=gradientLength*0.25;
     vec3 gradX=(c20-c00)*0.5+(c21-c01)+(c22-c02)*0.5;
     vec3 gradY=(c02-c00)*0.5+(c12-c10)+(c22-c20)*0.5;
-    float chromaEdge=(length(gradX)+length(gradY))*0.16;
-    float edge=max(lumEdge,chromaEdge*0.72);
+    float chromaEdge=(length(gradX.yz)+length(gradY.yz))*0.08;
+    float edge=pow(max(lumEdge,chromaEdge*0.42),1.22)*1.62;
 
-    // Exposure and restrained colour correction. No global grey-world correction is imposed.
-    vec3 c=base*u_autoGain*clamp(u_sceneExposure,0.88,1.14);
-    c+=vec3(u_warmth*0.0018+u_tint*0.00045,-u_tint*0.0008,-u_warmth*0.0015+u_tint*0.00045);
-    float originalL=lum(c);
-    c+=vec3(u_brightness/100.0);
+    // Luminance and colour axes are separated: tonal changes do not arbitrarily shift hue.
+    vec3 c=base;
+    c.z+=u_warmth*0.00075;
+    c.y+=u_tint*0.00075;
+    c.x+=u_brightness/300.0;
     float y=lum(c);
-    float shadowLift=max(0.0,0.48-y)*(u_shadows/100.0)*0.34;
-    float highlightCut=max(0.0,y-0.62)*(u_highlights/100.0)*0.28;
-    c+=vec3(shadowLift-highlightCut);
-    c=(c-0.5)*(u_contrast/100.0)+0.5;
-    y=lum(c);
+    float shadowLift=max(0.0,0.34-y)*(u_shadows/100.0)*0.20;
+    float highlightCut=max(0.0,y-0.76)*(u_highlights/100.0)*0.20;
+    c.x+=shadowLift-highlightCut;
+    float dynamicContrast=clamp(u_sceneQuality.w,0.96,1.04);
+    c.x=(c.x-0.5)*(u_contrast/100.0)*dynamicContrast+0.5;
     float saturation=u_saturation/100.0;
-    float chromaScale=1.0+(u_vibrance/100.0-0.5)*(1.0-satRange(c));
-    c=vec3(y)+(c-vec3(y))*saturation*chromaScale;
-    c=clamp(c,0.0,1.0);
+    float chromaScale=1.0+(u_vibrance/100.0-0.5)*(1.0-satRange(c))*0.55;
+    c.yz*=saturation*chromaScale;
+    c.x=clamp(c.x,0.0,1.0);
+    c.yz=clamp(c.yz,vec2(-0.5),vec2(0.5));
 
-    // Per-pixel colour-region estimates. These are lightweight colour-space heuristics, not AI segmentation.
-    float mx=max(c.r,max(c.g,c.b));
-    float mn=min(c.r,min(c.g,c.b));
-    float chroma=mx-mn;
-    float skinA=smoothstep(0.015,0.12,c.r-c.g);
-    float skinB=smoothstep(0.010,0.09,c.g-c.b);
-    float skinL=smoothstep(0.14,0.30,y)*(1.0-smoothstep(0.80,0.94,y));
-    float skin=skinA*skinB*skinL*(1.0-smoothstep(0.45,0.72,chroma))*u_skinProtect;
-    float foliage=smoothstep(0.015,0.13,c.g-max(c.r,c.b))*smoothstep(0.06,0.22,chroma);
-    float sky=smoothstep(0.005,0.105,c.b-max(c.r,c.g)*0.92)*smoothstep(0.07,0.22,chroma)*smoothstep(0.22,0.48,y);
-    float sceneComposition=clamp(0.70+u_sceneStats.x*0.16+u_sceneStats.y*0.16+u_sceneStats.z*0.08,0.60,1.0);
-    float sceneFactor=clamp(u_regionStrength,0.0,1.0)*u_sceneAware*sceneComposition;
-    c.r+=skin*0.018*sceneFactor;
-    c.g+=foliage*0.026*sceneFactor;
-    c.r-=foliage*0.006*sceneFactor;
-    c.b+=sky*0.024*sceneFactor;
-    c.g+=sky*0.004*sceneFactor;
-    c=clamp(c,0.0,1.0);
+    // Soft highlight shoulder, driven by the measured bright-pixel share.
+    float brightShare=clamp(u_sceneQuality.y*1.6+u_highlights/100.0*0.22,0.0,0.32);
+    float beforeShoulder=c.x;
+    float shoulderY=0.78+0.22*(1.0-exp(-max(0.0,beforeShoulder-0.78)*2.2));
+    c.x=mix(c.x,shoulderY,smoothstep(0.70,0.99,beforeShoulder)*brightShare);
 
-    // Toon shading quantizes luminance instead of breaking each RGB channel independently.
-    float levels=max(2.0,u_bands);
-    float qY=floor(y*(levels-1.0)+0.5)/(levels-1.0);
-    float stylizedY=mix(y,qY,clamp(u_intensity,0.0,1.0)*0.94);
-    vec3 anime=clamp(c+vec3(stylizedY-y),0.0,1.0);
-    float shadowMask=1.0-smoothstep(0.10,0.60,stylizedY);
-    float midMask=smoothstep(0.10,0.35,stylizedY)*(1.0-smoothstep(0.66,0.90,stylizedY));
-    float highlightMask=smoothstep(0.66,0.94,stylizedY);
+    // Region masks use the original source colour but grade in OKLab to preserve hue.
+    float sr=srcMax;
+    float sn=srcMin;
+    float sourceChroma=srcChroma;
+    float skinA=smoothstep(0.008,0.105,centerSrgb.r-centerSrgb.g);
+    float skinB=smoothstep(0.006,0.085,centerSrgb.g-centerSrgb.b);
+    float skinL=smoothstep(0.055,0.20,c.x)*(1.0-smoothstep(0.84,0.96,c.x));
+    float skin=skinA*skinB*skinL*(1.0-smoothstep(0.55,0.80,sourceChroma))*u_skinProtect;
+    float foliage=smoothstep(0.022,0.14,centerSrgb.g-max(centerSrgb.r,centerSrgb.b))*smoothstep(0.08,0.25,sourceChroma);
+    float skyZone=smoothstep(0.42,0.78,v_uv.y);
+    float sky=smoothstep(0.020,0.13,centerSrgb.b-max(centerSrgb.r,centerSrgb.g)*0.94)*smoothstep(0.09,0.26,sourceChroma)*smoothstep(0.28,0.58,c.x)*skyZone;
+    float sceneComposition=clamp(0.65+u_sceneStats.x*0.13+u_sceneStats.y*0.13+u_sceneStats.z*0.09,0.60,1.0);
+    float sceneFactor=clamp(u_regionStrength,0.0,0.50)*u_sceneAware*sceneComposition;
+    c.y+=skin*0.0015*sceneFactor-foliage*0.0014*sceneFactor;
+    c.z+=skin*0.0010*sceneFactor-sky*0.0018*sceneFactor;
+
+    // Soft banding creates anime-like cel regions without coarse colour quantization.
+    float levels=max(3.0,u_bands);
+    float qY=softBands(c.x,levels);
+    float toonMix=clamp(u_intensity*0.98,0.0,0.78);
+    vec3 anime=c;
+    anime.x=mix(c.x,qY,toonMix);
+    float shadowMask=1.0-smoothstep(0.08,0.42,anime.x);
+    float midMask=smoothstep(0.12,0.34,anime.x)*(1.0-smoothstep(0.70,0.91,anime.x));
+    float highlightMask=smoothstep(0.72,0.96,anime.x);
     float palettePower=clamp(u_intensity,0.0,1.0);
-    anime=mix(anime,u_shadowTint,shadowMask*0.105*palettePower);
-    anime=mix(anime,anime*vec3(1.035,1.015,0.985),midMask*0.10*palettePower);
-    anime=mix(anime,anime*vec3(1.025,1.035,1.055),highlightMask*0.055*palettePower);
-    // Preserve facial colour transitions while giving scenery richer region separation.
-    anime=mix(anime,clamp(anime+vec3(0.010,0.003,-0.004),0.0,1.0),skin*0.55);
-    anime=mix(anime,clamp(anime*vec3(0.985,1.035,0.985),0.0,1.0),foliage*0.55*sceneFactor);
-    anime=mix(anime,clamp(anime*vec3(0.97,1.005,1.045),0.0,1.0),sky*0.50*sceneFactor);
+    vec3 shadowLab=linearToOklab(srgbToLinear(u_shadowTint));
+    anime=mix(anime,shadowLab,shadowMask*0.045*palettePower);
+    anime.y+=midMask*0.0012*palettePower;
+    anime.z+=highlightMask*0.0015*palettePower;
+    anime.y+=skin*0.0008;
 
-    // Detail recovery and anti-aliased, multi-signal ink contours.
-    vec3 sharpened=anime+(c-smoothColor)*(u_sharpness/100.0)*0.55;
-    anime=clamp(mix(anime,sharpened,clamp(u_structureRecover,0.0,1.0)),0.0,1.0);
-    float edgeThreshold=mix(0.045,0.245,clamp(u_edgeThreshold/100.0,0.0,1.0));
-    float edgeAA=max(fwidth(edge)*1.35,0.008);
+    // Fine-detail recovery and clean anti-aliased line work.
+    vec3 sharpened=anime+(c-smoothColor)*(u_sharpness/100.0)*0.48;
+    anime=mix(anime,sharpened,clamp(u_structureRecover,0.0,1.0));
+    float edgeThreshold=mix(0.020,0.150,clamp(u_edgeThreshold/100.0,0.0,1.0));
+    float edgeAA=max(fwidth(edge)*1.55,0.010);
     float line=smoothstep(edgeThreshold-edgeAA,edgeThreshold+edgeAA,edge);
-    line*=u_outline/100.0;
-    line*=1.0-skin*0.26;
+    line*=u_outline*1.04;
+    line*=1.0-skin*0.28;
     line*=1.0-u_outlineNone;
-    anime=mix(anime,u_outlineTint,clamp(line*0.92,0.0,0.92));
+    vec3 outlineLab=linearToOklab(srgbToLinear(u_outlineTint));
+    anime=mix(anime,outlineLab,clamp(line,0.0,0.46));
 
-    if(u_edgePreview>0.5) anime=vec3(1.0-line)+vec3(line*0.85,line*0.18,line*0.05);
-    if(u_focusPeaking>0.5&&edge>0.12) anime=mix(anime,vec3(0.1,1.0,0.45),0.72);
-    if(u_highlightWarn>0.5&&lum(c11)>0.96) anime=mix(anime,vec3(1.0,0.12,0.08),0.72);
-    if(u_shadowWarn>0.5&&lum(c11)<0.035) anime=mix(anime,vec3(0.12,0.38,1.0),0.72);
-    if(u_colorClipWarn>0.5&&max(c11.r,max(c11.g,c11.b))>0.995&&min(c11.r,min(c11.g,c11.b))<0.04) anime=mix(anime,vec3(1.0,0.0,0.8),0.70);
-    if(u_compare>0.5&&v_uv.x<0.5) anime=c11;
-    if(u_original>0.5) anime=c11;
-    outColor=vec4(clamp(anime,0.0,1.0),1.0);
+    if(u_edgePreview>0.5){vec3 e=mix(vec3(1.0),vec3(0.96,0.10,0.05),clamp(line,0.0,1.0));anime=linearToOklab(srgbToLinear(e));}
+    if(u_focusPeaking>0.5&&edge>0.12){vec3 f=linearToOklab(srgbToLinear(vec3(0.1,1.0,0.45)));anime=mix(anime,f,0.72);}
+    if(u_highlightWarn>0.5&&lum(c11)>0.96){vec3 w=linearToOklab(srgbToLinear(vec3(1.0,0.12,0.08)));anime=mix(anime,w,0.72);}
+    if(u_shadowWarn>0.5&&lum(c11)<0.035){vec3 w=linearToOklab(srgbToLinear(vec3(0.12,0.38,1.0)));anime=mix(anime,w,0.72);}
+    if(u_colorClipWarn>0.5&&sr>0.995&&sn<0.04){vec3 w=linearToOklab(srgbToLinear(vec3(1.0,0.0,0.8)));anime=mix(anime,w,0.70);}
+
+    vec3 outSrgb=linearToSrgb(clamp(oklabToLinear(anime),vec3(0.0),vec3(1.0)));
+    if(u_compare>0.5&&v_uv.x<0.5)outSrgb=centerSrgb;
+    if(u_original>0.5)outSrgb=centerSrgb;
+    outColor=vec4(clamp(outSrgb,0.0,1.0),1.0);
   }`;
 
   function toast(message, duration=2600){
@@ -413,7 +489,7 @@
       gl.useProgram(program);const pos=gl.getAttribLocation(program,'a_position');gl.enableVertexAttribArray(pos);gl.vertexAttribPointer(pos,2,gl.FLOAT,false,0,0);
       const texture=gl.createTexture();gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,texture);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
       state.gl=gl;state.ctx2d=null;state.program=program;state.texture=texture;state.textureWidth=0;state.textureHeight=0;state.renderer={mode:'webgl2',buffer,uniforms:{}};
-      ['u_image','u_texel','u_uvScale','u_mirror','u_intensity','u_outline','u_bands','u_vibrance','u_brightness','u_contrast','u_saturation','u_warmth','u_tint','u_shadows','u_highlights','u_sharpness','u_denoise','u_edgeThreshold','u_shadowTint','u_outlineTint','u_autoGain','u_outlineNone','u_compare','u_highlightWarn','u_shadowWarn','u_focusPeaking','u_edgePreview','u_colorClipWarn','u_original','u_sceneExposure','u_regionStrength','u_sceneAware','u_skinProtect','u_structureRecover','u_sceneStats'].forEach(n=>state.renderer.uniforms[n]=gl.getUniformLocation(program,n));
+      ['u_image','u_texel','u_uvScale','u_mirror','u_intensity','u_outline','u_bands','u_vibrance','u_brightness','u_contrast','u_saturation','u_warmth','u_tint','u_shadows','u_highlights','u_sharpness','u_denoise','u_edgeThreshold','u_shadowTint','u_outlineTint','u_autoGain','u_outlineNone','u_compare','u_highlightWarn','u_shadowWarn','u_focusPeaking','u_edgePreview','u_colorClipWarn','u_original','u_sceneExposure','u_regionStrength','u_sceneAware','u_skinProtect','u_structureRecover','u_sceneStats','u_sceneQuality'].forEach(n=>state.renderer.uniforms[n]=gl.getUniformLocation(program,n));
       gl.uniform1i(state.renderer.uniforms.u_image,0);
       ui.canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();cancelAnimationFrame(state.raf);state.renderError='WebGL context lost';toast('Graphics context lost. Restart the camera to rebuild the renderer.',5000);setStatus('GPU LOST',false);});
       ui.canvas.addEventListener('webglcontextrestored',()=>{state.renderer=null;state.gl=null;state.renderError='';try{initRenderer();if(state.sourceMode!=='none')startRenderLoop();toast('Graphics context restored.');}catch(e){toast(`Graphics recovery failed: ${e.message}`,5000);}});
@@ -438,10 +514,10 @@
     const pixels=frame.data,src=new Uint8ClampedArray(pixels),bands=Math.max(2,Number(state.params.bands)||4);
     const tones=toneColors(),shadow=tones.shadow,outline=tones.outline;
     const intensity=(state.params.intensity||0)/100,outlineAmt=(state.params.outline||0)/100;
-    const contrast=(state.params.contrast||100)/100,saturation=(state.params.saturation||100)/100,vibrance=(state.params.vibrance||50)/100;
+    const contrast=(state.params.contrast||100)/100*(state.sceneAnalysis?.adaptiveContrast||1),saturation=(state.params.saturation||100)/100,vibrance=(state.params.vibrance||50)/100;
     const brightness=(state.params.brightness||0)/100,warmth=(state.params.warmth||0)*.0026,tint=(state.params.tint||0)*.001;
     const shadowLift=(state.params.shadows||0)/100*.30,highlightCut=(state.params.highlights||0)/100*.25;
-    const gain=state.autoGain||[1,1,1],threshold=(state.params.edgeThreshold||35)*.0009+.012;
+    const gain=state.autoGain||[1,1,1],threshold=(state.params.edgeThreshold||40)*.00055+.035;
     const lumAt=k=>.2126*src[k]+.7152*src[k+1]+.0722*src[k+2];
     const edgeAt=(x,y)=>{
       const il=(y*w+Math.max(0,x-1))*4,ir=(y*w+Math.min(w-1,x+1))*4,it=(Math.max(0,y-1)*w+x)*4,ib=(Math.min(h-1,y+1)*w+x)*4;
@@ -451,7 +527,7 @@
       const i=(y*w+x)*4,edge=edgeAt(x,y);
       const il=(y*w+Math.max(0,x-1))*4,ir=(y*w+Math.min(w-1,x+1))*4,it=(Math.max(0,y-1)*w+x)*4,ib=(Math.min(h-1,y+1)*w+x)*4;
       const avgR=(src[il]+src[ir]+src[it]+src[ib])/1020,avgG=(src[il+1]+src[ir+1]+src[it+1]+src[ib+1])/1020,avgB=(src[il+2]+src[ir+2]+src[it+2]+src[ib+2])/1020;
-      const denoiseFactor=(state.params.denoise||0)/100*.35*(1-Math.min(1,edge*8));
+      const denoiseFactor=(state.params.denoise||0)/100*.58*(1-Math.min(1,edge*5));
       let r=src[i]/255*gain[0]*state.sceneExposure,g=src[i+1]/255*gain[1]*state.sceneExposure,b=src[i+2]/255*gain[2]*state.sceneExposure;
       r=r*(1-denoiseFactor)+avgR*denoiseFactor;g=g*(1-denoiseFactor)+avgG*denoiseFactor;b=b*(1-denoiseFactor)+avgB*denoiseFactor;
       const sharpen=(state.structureRecover?(state.params.sharpness||0)/100*.65:0);r+=(src[i]/255-avgR)*sharpen;g+=(src[i+1]/255-avgG)*sharpen;b+=(src[i+2]/255-avgB)*sharpen;
@@ -464,21 +540,27 @@
       const sat=saturation+(1-vibrance)*.18;
       r=l+(r-l)*sat;g=l+(g-l)*sat;b=l+(b-l)*sat;
       const chroma=Math.max(r,g,b)-Math.min(r,g,b);
-      const skin=(state.skinProtect?1:0)*Math.max(0,Math.min(1,(r-g-.015)*8))*Math.max(0,Math.min(1,(g-b-.01)*9))*Math.max(0,Math.min(1,(l-.14)*5))*Math.max(0,1-chroma*.9);
+      const skin=(state.skinProtect?1:0)*Math.max(0,Math.min(1,(r-g-.008)*7))*Math.max(0,Math.min(1,(g-b-.006)*8))*Math.max(0,Math.min(1,(l-.055)*6))*Math.max(0,1-chroma*.55);
       const foliage=Math.max(0,Math.min(1,(g-Math.max(r,b)-.025)*8))*Math.max(0,Math.min(1,chroma*4));
-      const sky=Math.max(0,Math.min(1,(b-Math.max(r,g)-.02)*8))*Math.max(0,Math.min(1,chroma*4))*Math.max(0,Math.min(1,(l-.2)*4));
-      const sceneMix=state.sceneAware?0.8:0;
-      r+=skin*.012*sceneMix-foliage*.005*sceneMix+sky*.004*sceneMix;
-      g+=foliage*.025*sceneMix+sky*.003*sceneMix;
-      b+=sky*.025*sceneMix;
+      const sky=(y<h*.58?1:0)*Math.max(0,Math.min(1,(b-Math.max(r,g)-.035)*7))*Math.max(0,Math.min(1,chroma*3))*Math.max(0,Math.min(1,(l-.28)*3));
+      const sceneMix=state.sceneAware?0.34:0;
+      r+=skin*.003*sceneMix;
+      g+=foliage*.010*sceneMix;
+      b+=sky*.008*sceneMix;
       l=.2126*r+.7152*g+.0722*b;
-      const qY=Math.round(Math.max(0,Math.min(1,l))*(bands-1))/(bands-1);
-      const toonL=l*(1-intensity)+qY*intensity;
+      const brightShare=Math.max(0,Math.min(.30,(state.sceneAnalysis?.brightRatio||0)*1.6+(state.params.highlights||0)/100*.20));
+      const shoulderY=.78+.22*(1-Math.exp(-Math.max(0,l-.78)*2.2));
+      const shoulderMix=Math.max(0,Math.min(1,(l-.70)/.29))*brightShare;
+      const shoulderShift=(shoulderY-l)*shoulderMix;r+=shoulderShift;g+=shoulderShift;b+=shoulderShift;l=.2126*r+.7152*g+.0722*b;
+      const scaled=Math.max(0,Math.min(1,l))*(bands-1),band=Math.floor(scaled),part=scaled-band;
+      const eased=(()=>{const t=Math.max(0,Math.min(1,(part-.25)/.50));return t*t*(3-2*t);})();
+      const qY=(band+eased)/(bands-1);
+      const toonL=l*(1-intensity*.88)+qY*(intensity*.88);
       const toneShift=toonL-l;
       r+=toneShift;g+=toneShift;b+=toneShift;
-      const dark= Math.max(0,Math.min(.55,(.58-l)*1.45));
-      r=r*(1-dark*.17)+shadow[0]*dark*.18;g=g*(1-dark*.17)+shadow[1]*dark*.18;b=b*(1-dark*.17)+shadow[2]*dark*.18;
-      const line=state.params.outlineColor==='none'?0:Math.max(0,Math.min(1,(edge-threshold)*16))*outlineAmt*.88;
+      const dark= Math.max(0,Math.min(.55,(.48-l)*1.20));
+      r=r*(1-dark*.08)+shadow[0]*dark*.08;g=g*(1-dark*.08)+shadow[1]*dark*.08;b=b*(1-dark*.08)+shadow[2]*dark*.08;
+      const line=state.params.outlineColor==='none'?0:Math.max(0,Math.min(1,(edge-threshold)*14))*outlineAmt*.82;
       r=r*(1-line)+outline[0]*255/255*line;g=g*(1-line)+outline[1]*line;b=b*(1-line)+outline[2]*line;
       if(state.edgePreview){r=1-line+line*.85;g=1-line+line*.18;b=1-line+line*.05;}
       if(state.focusPeaking&&edge>.12){r=r*.28+.1*.72;g=g*.28+1*.72;b=b*.28+.45*.72;}
@@ -516,7 +598,7 @@
   function uniform3f(name,x,y,z){const gl=state.gl,u=state.renderer?.uniforms[name];if(u!==undefined&&u!==null)gl.uniform3f(u,x,y,z);}
   function parseHexColor(hex,fallback){const m=/^#?([0-9a-f]{6})$/i.exec(hex||'');if(!m)return fallback;return [0,2,4].map(i=>parseInt(m[1].slice(i,i+2),16)/255);}
   function toneColors(){
-    const shadowPreset={cool:[.29,.38,.58],neutral:[.36,.36,.37],warm:[.46,.31,.23],purple:[.39,.29,.55]}[state.params.shadowTone||'cool'];
+    const shadowPreset={cool:[.32,.37,.48],neutral:[.43,.43,.44],warm:[.48,.38,.31],purple:[.42,.37,.50]}[state.params.shadowTone||'cool'];
     const outlinePreset={dark:[.035,.045,.06],navy:[.025,.045,.12],brown:[.13,.075,.055],none:[0,0,0]}[state.params.outlineColor||'dark'];
     return {shadow:parseHexColor(state.params.shadowCustom,shadowPreset),outline:parseHexColor(state.params.outlineCustom,outlinePreset),none:state.params.outlineColor==='none'?1:0};
   }
@@ -543,7 +625,7 @@
       uniform1f('u_mirror',state.mirror&&state.cameraFacing==='user'&&state.sourceMode==='camera'?1:0);
       uniform1f('u_intensity',state.params.intensity/100);uniform1f('u_outline',state.params.outline/100);uniform1f('u_bands',state.params.bands);uniform1f('u_vibrance',state.params.vibrance);uniform1f('u_brightness',state.params.brightness);uniform1f('u_contrast',state.params.contrast);uniform1f('u_saturation',state.params.saturation);uniform1f('u_warmth',state.params.warmth);uniform1f('u_tint',state.params.tint||0);uniform1f('u_shadows',state.params.shadows||0);uniform1f('u_highlights',state.params.highlights||0);uniform1f('u_sharpness',state.params.sharpness??25);uniform1f('u_denoise',state.params.denoise??10);uniform1f('u_edgeThreshold',state.params.edgeThreshold);
       const tones=toneColors();uniform3f('u_shadowTint',...tones.shadow);uniform3f('u_outlineTint',...tones.outline);uniform3f('u_autoGain',...state.autoGain);uniform1f('u_outlineNone',tones.none);
-      uniform1f('u_sceneExposure',state.sceneExposure);uniform1f('u_regionStrength',0.78);uniform1f('u_sceneAware',state.sceneAware?1:0);uniform1f('u_skinProtect',state.skinProtect?1:0);uniform1f('u_structureRecover',state.structureRecover?1:0);{const u=state.renderer.uniforms.u_sceneStats;if(u)gl.uniform4f(u,...state.sceneStats);}uniform1f('u_compare',state.compare?1:0);uniform1f('u_highlightWarn',state.warningHighlights?1:0);uniform1f('u_shadowWarn',state.warningShadows?1:0);uniform1f('u_focusPeaking',state.focusPeaking?1:0);uniform1f('u_edgePreview',state.edgePreview?1:0);uniform1f('u_colorClipWarn',state.colorClipWarning?1:0);uniform1f('u_original',state.holdOriginal?1:0);
+      uniform1f('u_sceneExposure',state.sceneExposure);uniform1f('u_regionStrength',0.38);uniform1f('u_sceneAware',state.sceneAware?1:0);uniform1f('u_skinProtect',state.skinProtect?1:0);uniform1f('u_structureRecover',state.structureRecover?1:0);{const u=state.renderer.uniforms.u_sceneStats;if(u)gl.uniform4f(u,...state.sceneStats);const q=state.renderer.uniforms.u_sceneQuality;const a=state.sceneAnalysis||{};if(q)gl.uniform4f(q,Number(a.contrast)||0,Number(a.brightRatio)||0,Number(a.darkRatio)||0,Number(a.adaptiveContrast)||1);}uniform1f('u_compare',state.compare?1:0);uniform1f('u_highlightWarn',state.warningHighlights?1:0);uniform1f('u_shadowWarn',state.warningShadows?1:0);uniform1f('u_focusPeaking',state.focusPeaking?1:0);uniform1f('u_edgePreview',state.edgePreview?1:0);uniform1f('u_colorClipWarn',state.colorClipWarning?1:0);uniform1f('u_original',state.holdOriginal?1:0);
       gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
       if(now){state.fpsCounter++;if(now-state.fpsStart>=1000){state.renderFps=state.fpsCounter*1000/(now-state.fpsStart);state.fpsCounter=0;state.fpsStart=now;$('fpsPill').textContent=`${Math.round(state.renderFps)} FPS`;if(state.outputMode==='preview'&&state.quality!=='smooth'){if(state.renderFps<22){state.lowFpsCount++;state.highFpsCount=0;}else if(state.renderFps>48){state.highFpsCount++;state.lowFpsCount=0;}else{state.lowFpsCount=0;state.highFpsCount=0;}if(state.lowFpsCount>=3&&state.adaptiveScale>.65){state.adaptiveScale=Math.max(.65,state.adaptiveScale*.88);state.lowFpsCount=0;state.performanceNote=`Adaptive resolution reduced to ${Math.round(state.adaptiveScale*100)}% to maintain smooth preview`;toast(state.performanceNote,3200);}else if(state.highFpsCount>=8&&state.adaptiveScale<1){state.adaptiveScale=Math.min(1,state.adaptiveScale+.05);state.highFpsCount=0;state.performanceNote=`Adaptive resolution increased to ${Math.round(state.adaptiveScale*100)}%`;}}updateDiagnosticsDisplay();}}
     }catch(err){state.renderError=err.message;console.error(err);toast('Rendering error: '+err.message,5000);stopRenderLoop();}
@@ -926,8 +1008,8 @@
 
   function setPage(page){document.querySelectorAll('.workspace-page').forEach(p=>p.classList.remove('active'));const target=$(page+'Page');if(target)target.classList.add('active');document.querySelectorAll('.tab-btn').forEach(b=>b.classList.toggle('active',b.dataset.page===page));if(page==='gallery')loadCaptures();if(page==='settings')updateDiagnosticsDisplay();if(page==='camera'&&state.sourceMode!=='none')renderOnce();}
   function saveCustomLook(){const name=prompt('Name this custom anime look','My Anime Look');if(!name||!name.trim())return;const item={id:`custom-${Date.now()}`,name:name.trim(),desc:'Custom look',swatch:'linear-gradient(110deg,#58a9c1,#bd8b9c 55%,#617d68)',v:{...state.params}};state.customLooks.push(item);persistPrefs();applyLook(item.id);renderLookCards();toast('Custom look saved in this browser.');}
-  function persistPrefs(){try{localStorage.setItem('aw-prefs',JSON.stringify({engineVersion:2,activeLook:state.activeLook,params:state.params,customLooks:state.customLooks,digitalZoom:state.digitalZoom,aspect:state.aspect,quality:state.quality,mirror:state.mirror,deviceId:state.deviceId,autoBalance:$('autoWhiteBalance')?.checked!==false,sceneAware:state.sceneAware,temporalLock:state.temporalLock,skinProtect:state.skinProtect,structureRecover:state.structureRecover}));}catch(e){console.warn('Could not save preferences',e);}}
-  function loadPrefs(){try{const x=JSON.parse(localStorage.getItem('aw-prefs')||'null');if(!x)return;state.customLooks=Array.isArray(x.customLooks)?x.customLooks:[];state.activeLook=x.activeLook||'clean';const base=[...LOOKS,...state.customLooks].find(l=>l.id===state.activeLook)||LOOKS[0];state.params={...base.v,...x.params};if((x.engineVersion||0)<2&&state.activeLook==='clean'){const oldDefaults={intensity:80,outline:55,bands:4,vibrance:56,brightness:0,contrast:108,saturation:103,warmth:0,edgeThreshold:35,sharpness:25,denoise:10};for(const [key,value] of Object.entries(oldDefaults)){if(x.params?.[key]===value&&base.v[key]!==undefined)state.params[key]=base.v[key];}if(x.params?.denoise===10)state.params.denoise=28;if(x.params?.sharpness===25)state.params.sharpness=35;}state.digitalZoom=x.digitalZoom||1;state.deviceId=x.deviceId||'';state.aspect=x.aspect||'source';state.quality=x.quality||'balanced';state.mirror=x.mirror!==false;state.autoBalance=x.autoBalance!==false;state.sceneAware=x.sceneAware!==false;state.temporalLock=x.temporalLock!==false;state.skinProtect=x.skinProtect!==false;state.structureRecover=x.structureRecover!==false;$('autoWhiteBalance').checked=state.autoBalance;$('sceneAwareToggle').checked=state.sceneAware;$('temporalLockToggle').checked=state.temporalLock;$('skinProtectToggle').checked=state.skinProtect;$('structureRecoverToggle').checked=state.structureRecover;$('aspectRatio').value=state.aspect;$('qualityMode').value=state.quality;$('mirrorToggle').checked=state.mirror;if((x.engineVersion||0)<2)persistPrefs();setDigitalZoom(state.digitalZoom);}catch(e){console.warn(e);}}
+  function persistPrefs(){try{localStorage.setItem('aw-prefs',JSON.stringify({engineVersion:5,activeLook:state.activeLook,params:state.params,customLooks:state.customLooks,digitalZoom:state.digitalZoom,aspect:state.aspect,quality:state.quality,mirror:state.mirror,deviceId:state.deviceId,autoBalance:$('autoWhiteBalance')?.checked!==false,sceneAware:state.sceneAware,temporalLock:state.temporalLock,skinProtect:state.skinProtect,structureRecover:state.structureRecover}));}catch(e){console.warn('Could not save preferences',e);}}
+  function loadPrefs(){try{const x=JSON.parse(localStorage.getItem('aw-prefs')||'null');if(!x)return;state.customLooks=Array.isArray(x.customLooks)?x.customLooks:[];state.activeLook=x.activeLook||'clean';const base=[...LOOKS,...state.customLooks].find(l=>l.id===state.activeLook)||LOOKS[0];state.params={...base.v,...x.params};if((x.engineVersion||0)<5&&state.activeLook==='clean'){const p=x.params||{};const knownOldDefault=Number(p.intensity)===66&&Number(p.outline)===48&&Number(p.bands)===6;const legacyOverprocessed=Number(p.intensity)>=85||Number(p.outline)>=60||Number(p.bands)<=4||Number(p.vibrance)>=62||Number(p.contrast)>=112||Number(p.saturation)>=110;if(knownOldDefault||legacyOverprocessed||!Number.isFinite(Number(p.intensity)))state.params={...DEFAULTS,...LOOKS[0].v};}state.digitalZoom=x.digitalZoom||1;state.deviceId=x.deviceId||'';state.aspect=x.aspect||'source';state.quality=x.quality||'balanced';state.mirror=x.mirror!==false;state.autoBalance=x.autoBalance!==false;state.sceneAware=x.sceneAware!==false;state.temporalLock=x.temporalLock!==false;state.skinProtect=x.skinProtect!==false;state.structureRecover=x.structureRecover!==false;$('autoWhiteBalance').checked=state.autoBalance;$('sceneAwareToggle').checked=state.sceneAware;$('temporalLockToggle').checked=state.temporalLock;$('skinProtectToggle').checked=state.skinProtect;$('structureRecoverToggle').checked=state.structureRecover;$('aspectRatio').value=state.aspect;$('qualityMode').value=state.quality;$('mirrorToggle').checked=state.mirror;if((x.engineVersion||0)<5)persistPrefs();setDigitalZoom(state.digitalZoom);}catch(e){console.warn(e);}}
   function currentProfile(){return {version:1,name:'Camera Profile',created:Date.now(),activeLook:state.activeLook,params:{...state.params},cameraDeviceId:state.deviceId,cameraResolution:$('cameraResolution').value,digitalZoom:state.digitalZoom,aspect:state.aspect,quality:state.quality,mirror:state.mirror,photoFormat:$('photoFormat').value,photoResolution:$('photoResolution').value,recordFps:$('recordFps').value,recordQuality:$('recordQuality').value,recordResolution:$('recordResolution').value};}
   function loadProfileData(profile){state.activeLook=profile.activeLook||'clean';state.params={...DEFAULTS,...profile.params};state.deviceId=profile.cameraDeviceId||state.deviceId;$('cameraResolution').value=profile.cameraResolution||'1280x720';state.digitalZoom=profile.digitalZoom||1;state.aspect=profile.aspect||'source';state.quality=profile.quality||'balanced';state.mirror=profile.mirror!==false;$('aspectRatio').value=state.aspect;$('qualityMode').value=state.quality;$('mirrorToggle').checked=state.mirror;$('photoFormat').value=profile.photoFormat||'image/jpeg';$('photoResolution').value=profile.photoResolution||'1080';$('recordFps').value=profile.recordFps||'30';$('recordQuality').value=profile.recordQuality||'high';$('recordResolution').value=profile.recordResolution||'1080';setDigitalZoom(state.digitalZoom);syncControlValues();renderLookCards();persistPrefs();renderOnce();}
   function loadProfiles(){try{state.profiles=JSON.parse(localStorage.getItem('aw-profiles')||'[]');if(!Array.isArray(state.profiles))state.profiles=[];}catch(e){state.profiles=[];}refreshProfileSelect();}
@@ -951,44 +1033,59 @@
       const cx=state.analysisContext,w=state.analysisCanvas.width,h=state.analysisCanvas.height;
       cx.drawImage(source,0,0,w,h);
       const data=cx.getImageData(0,0,w,h).data;
-      const bins=new Array(32).fill(0);let sumL=0,sumSat=0,count=0,skinN=0,foliageN=0,skyN=0;
-      let p10L=1,p90L=0,neutralR=0,neutralG=0,neutralB=0,neutralN=0;
-      const lightValues=[];
-      for(let i=0;i<data.length;i+=4){
-        const r=data[i]/255,g=data[i+1]/255,b=data[i+2]/255;
-        const y=.2126*r+.7152*g+.0722*b;
-        const mx=Math.max(r,g,b),mn=Math.min(r,g,b),ch=mx-mn;
-        bins[Math.min(31,Math.floor(y*32))]++;
-        sumL+=y;sumSat+=ch;count++;lightValues.push(y);
-        const skin=(r>g+0.015&&g>b+0.01&&y>.14&&y<.88&&ch<.48);
-        const foliage=(g>r+0.035&&g>b+0.02&&ch>.08);
-        const sky=(b>r+0.025&&b>g-0.005&&ch>.07&&y>.2);
-        if(skin)skinN++;if(foliage)foliageN++;if(sky)skyN++;
-        // Only near-neutral midtone samples participate in white balance. Colourful subjects are not neutralised.
-        if(y>.24&&y<.84&&ch<.105){neutralR+=r;neutralG+=g;neutralB+=b;neutralN++;}
+      const bins=new Array(32).fill(0),lightValues=[];
+      let sumL=0,sumSat=0,count=0,skinN=0,foliageN=0,skyN=0,skyTopN=0,topPixels=0;
+      let neutralR=0,neutralG=0,neutralB=0,neutralN=0;
+      for(let y=0;y<h;y++)for(let x=0;x<w;x++){
+        const i=(y*w+x)*4,r=data[i]/255,g=data[i+1]/255,b=data[i+2]/255;
+        const l=.2126*r+.7152*g+.0722*b,mx=Math.max(r,g,b),mn=Math.min(r,g,b),ch=mx-mn;
+        bins[Math.min(31,Math.floor(l*32))]++;sumL+=l;sumSat+=ch;count++;lightValues.push(l);
+        const skin=r>g+.008&&g>b+.006&&l>.055&&l<.90&&ch<.60;
+        const foliage=g>r+.035&&g>b+.025&&ch>.09&&l>.08;
+        const top=y<h*.38; if(top)topPixels++;
+        // A sky estimate needs a bright blue/cyan patch in the upper frame; blue clothing and shadows alone are insufficient.
+        const sky=top&&b>r+.075&&b>g+.045&&b>.56&&l>.46&&ch>.11&&ch<.42;
+        if(skin)skinN++;if(foliage)foliageN++;if(sky){skyN++;skyTopN++;}
+        // Use only low-chroma midtones for a very small white-balance correction.
+        if(l>.22&&l<.86&&ch<.075){neutralR+=r;neutralG+=g;neutralB+=b;neutralN++;}
       }
       lightValues.sort((a,b)=>a-b);
-      const mean=sumL/Math.max(1,count),median=lightValues[Math.floor(lightValues.length*.50)]||mean;
-      p10L=lightValues[Math.floor(lightValues.length*.10)]||0;p90L=lightValues[Math.floor(lightValues.length*.90)]||1;
+      const at=q=>lightValues[Math.min(lightValues.length-1,Math.max(0,Math.floor((lightValues.length-1)*q)))]||0;
+      const mean=sumL/Math.max(1,count),p10=at(.10),median=at(.50),p90=at(.90),dynamic=p90-p10;
       const skin=skinN/Math.max(1,count),foliage=foliageN/Math.max(1,count),sky=skyN/Math.max(1,count),sat=sumSat/Math.max(1,count);
-      const darkRatio=lightValues.filter(v=>v<.10).length/Math.max(1,count),brightRatio=lightValues.filter(v=>v>.92).length/Math.max(1,count);
-      const targetExposure=median<.17?1.10:median<.30?1.06:median>.76?0.94:median>.64?0.97:1.0;
-      if(state.sceneAware){const blend=state.temporalLock?.10:.28;state.sceneExposure=state.sceneExposure*(1-blend)+targetExposure*blend;}
+      const darkRatio=lightValues.filter(v=>v<.075).length/Math.max(1,count),brightRatio=lightValues.filter(v=>v>.94).length/Math.max(1,count);
+      let targetExposure=1.0;
+      if(median<.22&&p90<.82)targetExposure=1.055;
+      else if(median<.32&&brightRatio<.08)targetExposure=1.035;
+      else if(median>.70||brightRatio>.18)targetExposure=.955;
+      else if(median>.61||brightRatio>.10)targetExposure=.98;
+      if(dynamic>.82)targetExposure=Math.min(targetExposure,1.0);
+      targetExposure=Math.max(.94,Math.min(1.06,targetExposure));
+      if(state.sceneAware){const blend=state.temporalLock?.075:.20;state.sceneExposure=state.sceneExposure*(1-blend)+targetExposure*blend;}
       else state.sceneExposure=1;
-      if(state.autoBalance&&neutralN>=Math.max(7,count*.012)){
+      if(state.autoBalance&&neutralN>=Math.max(10,count*.025)){
         const nr=neutralR/neutralN,ng=neutralG/neutralN,nb=neutralB/neutralN,avg=(nr+ng+nb)/3;
-        const target=[avg/Math.max(.08,nr),avg/Math.max(.08,ng),avg/Math.max(.08,nb)].map(v=>Math.max(.975,Math.min(1.025,v)));
-        const blend=state.temporalLock?.055:.14;
+        const target=[avg/Math.max(.08,nr),avg/Math.max(.08,ng),avg/Math.max(.08,nb)].map(v=>Math.max(.985,Math.min(1.015,v)));
+        const blend=state.temporalLock?.035:.08;
         state.autoGain=state.autoGain.map((v,i)=>v*(1-blend)+target[i]*blend);
-      }
+      } else if(!state.autoBalance) state.autoGain=[1,1,1];
+      const adaptiveContrast=Math.max(.96,Math.min(1.04,1+(0.46-dynamic)*.075-brightRatio*.06));
       state.sceneStats=[sky,foliage,skin,mean];
-      const kind=median<.24?'Low light':brightRatio>.16&&darkRatio>.16?'High dynamic range':sky>.20?'Sky / outdoor':foliage>.22?'Foliage / nature':skin>.16?'Portrait / people':sat<.12?'Low colour / neutral':'Mixed scene';
-      state.sceneAnalysis={skin,foliage,sky,light:median,contrast:p90L-p10L,neutralCount:neutralN,classification:kind,mean,sat,darkRatio,brightRatio};
+      const skyShare=skyTopN/Math.max(1,topPixels);
+      let kind='Balanced / mixed scene';
+      if(median<.22)kind='Low-light scene';
+      else if(brightRatio>.12&&darkRatio>.12)kind='High dynamic range';
+      else if(skyShare>.34&&sky>.15)kind='Bright blue upper-sky region';
+      else if(foliage>.20)kind='Green-dominant scene';
+      else if(skin>.14)kind='People / skin tones';
+      else if(sat<.10)kind='Low-colour / neutral scene';
+      else if(dynamic<.25)kind='Low-contrast scene';
+      state.sceneAnalysis={skin,foliage,sky,light:median,contrast:dynamic,p10,p90,mean,sat,darkRatio,brightRatio,adaptiveContrast,classification:kind,neutralCount:neutralN,skyUpperShare:skyShare};
       $('sceneTypeLabel').textContent=kind;
       $('engineStateDot').classList.add('active');$('engineFeedStatus').textContent='PROCESSING · SMART';$('sourceFeedStatus').textContent=state.sourceMode==='camera'?'CAMERA ACTIVE':'IMAGE SOURCE';
-      $('sceneMetrics').innerHTML=`<span>Skin <b>${Math.round(skin*100)}%</b></span><span>Foliage <b>${Math.round(foliage*100)}%</b></span><span>Sky <b>${Math.round(sky*100)}%</b></span><span>Light <b>${Math.round(median*100)}%</b></span>`;
+      $('sceneMetrics').innerHTML=`<span>Skin <b>${Math.round(skin*100)}%</b></span><span>Foliage <b>${Math.round(foliage*100)}%</b></span><span>Upper sky <b>${Math.round(skyShare*100)}%</b></span><span>Light <b>${Math.round(median*100)}%</b></span>`;
       const hist=$('histogram'),g=hist.getContext('2d');g.clearRect(0,0,hist.width,hist.height);g.fillStyle='#0b1014';g.fillRect(0,0,hist.width,hist.height);g.strokeStyle='#263943';g.lineWidth=1;
-      for(let y=1;y<4;y++){g.beginPath();g.moveTo(0,y*hist.height/4);g.lineTo(hist.width,y*hist.height/4);g.stroke();}
+      for(let yy=1;yy<4;yy++){g.beginPath();g.moveTo(0,yy*hist.height/4);g.lineTo(hist.width,yy*hist.height/4);g.stroke();}
       const max=Math.max(...bins,1);g.fillStyle='#56c7d8';bins.forEach((v,i)=>{const bw=hist.width/bins.length,bh=(v/max)*(hist.height-8);g.fillRect(i*bw,hist.height-bh,bw-1,bh);});
       $('histogramStatus').textContent=`${kind} · ${Math.round(state.sceneExposure*100)}% exposure`;updateDiagnosticsDisplay();
     }catch(e){$('histogramStatus').textContent='Scene analysis unavailable';console.info('Scene analysis skipped:',e.message);}
